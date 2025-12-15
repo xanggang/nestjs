@@ -1,0 +1,4 @@
+[[d1_databases]]
+binding = "DB" # 这是你在代码中访问 D1 时使用的环境变量名
+database_name = "listen"
+database_id = "051a751b-cd4e-4cba-b511-7a6fd9957fa2"
